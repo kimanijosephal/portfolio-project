@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+  line-height: 1.6;
+}
+header, footer { padding: 10px 0; }
+#site-header h1 { margin: 0; }
+#site-footer p { font-size: 0.9rem; color: #555; }
+
+footer{
+  max-height: fit-content;
+  align-content: baseline ;
+  background-color: rgb(190, 93, 23);
+}
